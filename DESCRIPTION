@@ -1,16 +1,15 @@
 Package: salescars
 Type: Package
-Title: What the Package Does (Title Case)
+Title: Chart Car Sales
 Version: 0.1.0
 Authors@R: c(
     person(
-      "Jane", "Doe",
-      email = "jane@example.com",
+      "Sara", "Aboudfer",
+      email = "saraaboudfer@usf.edu",
       role = c("aut", "cre")
     )
   )
-Description: More about what it does (maybe more than one line).
-    Continuation lines should be indented.
+Description: A package that summarizes and charts fabricated car sales records
 License: MIT + file LICENSE
 Encoding: UTF-8
 LazyData: true
