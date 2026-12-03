@@ -6,6 +6,11 @@
 \usage{
 \method{plot}{sales_report}(x, ...)
 }
+\arguments{
+\item{x}{A sales_report object.}
+
+\item{...}{Extra arguments (not used).}
+}
 \description{
 Plot method for sales_report
 }

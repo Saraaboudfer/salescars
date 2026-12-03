@@ -27,6 +27,9 @@ sales_report <- function(df) {
 }
 
 #' Print method for sales_report
+#'
+#' @param x A sales_report object.
+#' @param ... Extra arguments (not used).
 #' @export
 print.sales_report <- function(x, ...) {
   cat("Car Sales Report\n")
@@ -39,6 +42,10 @@ print.sales_report <- function(x, ...) {
 }
 
 #' Plot method for sales_report
+#'
+#' @param x A sales_report object.
+#' @param ... Extra arguments (not used).
+#' @importFrom graphics barplot
 #' @export
 plot.sales_report <- function(x, ...) {
   barplot(
